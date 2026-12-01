@@ -26,6 +26,22 @@
 	padding-inline-start: 1.25rem;
 }
 
+.ppcam-quantity-settings {
+	margin-block-start: 0.75rem;
+}
+
+.ppcam-quantity-settings h3 {
+	margin: 0;
+}
+
+.ppcam-quantity-settings p {
+	margin: 0.4rem 0;
+}
+
+.ppcam-quantity-settings p:last-child {
+	margin-block-end: 0;
+}
+
 .ppcam-global-layout .ppcam-fields {
 	grid-template-columns: minmax(0, 1fr);
 }

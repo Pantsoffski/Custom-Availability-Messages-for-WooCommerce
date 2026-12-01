@@ -78,7 +78,7 @@ CAM displays the configured time until dispatch. It does not calculate delivery 
 
 Yes. The classic WooCommerce product form and the Product Stock Indicator inside the Add to Cart with Options block can switch from the in-stock or low-stock message to the backorder message. WooCommerce must track the stock and allow backorders. The change reflects the quantity selected on the product page. It does not include units already in the cart. WooCommerce still validates purchases and stock.
 
-The browser compares the selected quantity with the in-stock threshold without making a request. If WooCommerce hides that stock count, CAM leaves the feature off unless you enable **Quantity-based messages with hidden stock** in the Availability messages settings. Enabling it lets a visitor determine the threshold. Without JavaScript, the original message remains.
+The browser compares the selected quantity with the in-stock threshold without making a request. If WooCommerce hides that stock count, CAM leaves the feature off unless you enable **Allow this also when stock quantities are hidden** under **Dynamic availability messages**, immediately below **Getting started**. Enabling it lets a visitor determine the threshold. Without JavaScript, the original message remains.
 
 = What happens when I deactivate or delete the plugin? =
 

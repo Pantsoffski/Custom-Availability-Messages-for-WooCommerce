@@ -86,25 +86,27 @@ final class Admin {
 		if ( self::SECTION !== $section ) {
 			return $settings;
 		}
-		return array(
+		$fields = array(
 			array(
 				'type'  => 'title',
 				'id'    => self::SECTION,
 				'title' => __( 'Availability messages', 'custom-availability-messages-for-woocommerce' ),
 			),
 			array( 'type' => 'ppcam_rules' ),
-			array(
+		);
+		// Its input is already rendered inside the rules panel on the Products settings screen.
+		if ( ! doing_action( 'woocommerce_settings_products' ) ) {
+			$fields[] = array(
 				'type'    => 'checkbox',
 				'id'      => Quantity_Messages::OPTION,
-				'title'   => __( 'Quantity-based messages with hidden stock', 'custom-availability-messages-for-woocommerce' ),
-				'desc'    => __( 'Allow the browser to learn the in-stock quantity so messages can change when a shopper selects more than is in stock.', 'custom-availability-messages-for-woocommerce' ),
 				'default' => 'no',
-			),
-			array(
-				'type' => 'sectionend',
-				'id'   => self::SECTION,
-			),
+			);
+		}
+		$fields[] = array(
+			'type' => 'sectionend',
+			'id'   => self::SECTION,
 		);
+		return $fields;
 	}
 
 	/** Render global settings and a live preview for each state. */
@@ -121,6 +123,15 @@ final class Admin {
 						<li><?php esc_html_e( 'Insert {lead_time} to show the dispatch time set here or inherited. With a range of 5–7 calendar days, “Available (ships in {lead_time})” becomes “Available (ships in 5–7 calendar days)”.', 'custom-availability-messages-for-woocommerce' ); ?></li>
 					</ul>
 				</details>
+				<section class="ppcam-help ppcam-quantity-settings" aria-labelledby="ppcam-quantity-heading">
+					<h3 id="ppcam-quantity-heading"><?php esc_html_e( 'Dynamic availability messages', 'custom-availability-messages-for-woocommerce' ); ?></h3>
+					<p><?php esc_html_e( 'Automatically adjust availability messages and dispatch lead times to the quantity selected by the customer.', 'custom-availability-messages-for-woocommerce' ); ?></p>
+					<label for="<?php echo esc_attr( Quantity_Messages::OPTION ); ?>">
+						<input type="checkbox" id="<?php echo esc_attr( Quantity_Messages::OPTION ); ?>" name="<?php echo esc_attr( Quantity_Messages::OPTION ); ?>" value="1" aria-describedby="ppcam-quantity-privacy" <?php checked( WC_Admin_Settings::get_option( Quantity_Messages::OPTION, 'no' ), 'yes' ); ?>>
+						<?php esc_html_e( 'Allow this also when stock quantities are hidden', 'custom-availability-messages-for-woocommerce' ); ?>
+					</label>
+					<p id="ppcam-quantity-privacy" class="description"><?php esc_html_e( 'Enabling this option allows customers to determine the available stock quantity by changing the selected quantity or inspecting the page data.', 'custom-availability-messages-for-woocommerce' ); ?></p>
+				</section>
 			<?php
 			wp_nonce_field( self::SECTION, 'ppcam_global_nonce', false );
 			$this->render_rules( get_option( Rules::OPTION ), get_option( Lead_Times::OPTION ), 'ppcam_global', 'ppcam-global' );

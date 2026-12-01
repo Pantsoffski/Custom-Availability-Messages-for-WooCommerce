@@ -43,58 +43,58 @@ msgstr "Ustawienia"
 
 #: includes/class-admin.php:74
 #: includes/class-admin.php:93
-#: includes/class-admin.php:265
-#: includes/class-admin.php:279
-#: includes/class-admin.php:355
-#: includes/class-admin.php:393
+#: includes/class-admin.php:276
+#: includes/class-admin.php:290
+#: includes/class-admin.php:366
+#: includes/class-admin.php:404
 msgid "Availability messages"
 msgstr "Komunikaty dostępności"
 
-#: includes/class-admin.php:116
+#: includes/class-admin.php:118
 msgid "Getting started"
 msgstr "Pierwsze kroki"
 
-#: includes/class-admin.php:118
+#: includes/class-admin.php:120
 msgid "Set global rules here under WooCommerce → Settings → Products → Availability messages."
 msgstr "Reguły globalne ustawisz tutaj, w sekcji WooCommerce → Ustawienia → Produkty → Komunikaty dostępności."
 
-#: includes/class-admin.php:119
+#: includes/class-admin.php:121
 msgid "To set an override, edit a product category, open Product data → Inventory, or expand Availability messages inside a variation."
 msgstr "Aby ustawić własną regułę, edytuj kategorię produktu, otwórz Dane produktu → Magazyn lub rozwiń Komunikaty dostępności w wariancie."
 
-#: includes/class-admin.php:120
+#: includes/class-admin.php:122
 msgid "Rules are checked from variation to product, assigned categories, parent categories, then global settings. Low stock falls back to In stock if it has no rule."
 msgstr "Wtyczka sprawdza reguły kolejno w wariancie, produkcie, przypisanych kategoriach, ich kategoriach nadrzędnych i ustawieniach globalnych. Gdy brak reguły dla niskiego stanu, używa reguł stanu W magazynie."
 
-#: includes/class-admin.php:121
+#: includes/class-admin.php:123
 msgid "Insert {lead_time} to show the dispatch time set here or inherited. With a range of 5–7 calendar days, “Available (ships in {lead_time})” becomes “Available (ships in 5–7 calendar days)”."
 msgstr "Wstaw {lead_time}, aby pokazać własny lub odziedziczony termin wysyłki. Przy zakresie 5–7 dni kalendarzowych „Produkt dostępny (wysyłka {lead_time})” zmienia się na „Produkt dostępny (wysyłka 5–7 dni kalendarzowych)”."
 
-#: includes/class-admin.php:149
+#: includes/class-admin.php:160
 msgid "Would you like to share your experience with Custom Availability Messages for WooCommerce?"
 msgstr ""
 "Czy chcesz podzielić się swoją opinią o Custom Availability Messages for "
 "WooCommerce?"
 
-#: includes/class-admin.php:154
+#: includes/class-admin.php:165
 msgid "Review this plugin on WordPress.org"
 msgstr "Oceń tę wtyczkę na WordPress.org"
 
-#: includes/class-admin.php:155
+#: includes/class-admin.php:166
 msgid "Dismiss permanently"
 msgstr "Nie pokazuj ponownie"
 
-#: includes/class-admin.php:295
+#: includes/class-admin.php:306
 msgid "Inherit / Default continues to the next category or the global rule for this state."
 msgstr ""
 "Tryb Dziedzicz / Domyślne sprawdza kolejną kategorię lub regułę globalną dla"
 " tego stanu."
 
-#: includes/class-admin.php:297
+#: includes/class-admin.php:308
 msgid "Category priority"
 msgstr "Priorytet kategorii"
 
-#: includes/class-admin.php:299
+#: includes/class-admin.php:310
 msgid "The default is 0. Negative values are allowed. When more than one assigned category has a rule for the same state, the higher number wins. For example, Jackets (10) takes priority over Sale (0). Ancestors are checked separately, after assigned categories."
 msgstr ""
 "Domyślny priorytet to 0. Możesz wpisać liczbę ujemną. Jeśli kilka "
@@ -102,197 +102,197 @@ msgstr ""
 "liczba. Na przykład Kurtki (10) mają pierwszeństwo przed Wyprzedażą (0). "
 "Kategorie nadrzędne są sprawdzane później, w osobnej grupie."
 
-#: includes/class-admin.php:356
+#: includes/class-admin.php:367
 msgid "Inherit / Default uses the category or global rule for this state."
 msgstr ""
 "Tryb Dziedzicz / Domyślne stosuje regułę kategorii lub regułę globalną dla "
 "tego stanu."
 
-#: includes/class-admin.php:394
+#: includes/class-admin.php:405
 msgid "Inherit / Default uses the parent product’s rule for this state, then checks its categories and global settings."
 msgstr ""
 "Tryb Dziedzicz / Domyślne sprawdza regułę produktu nadrzędnego dla tego "
 "stanu, a potem jego kategorie i ustawienia globalne."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:473
 msgid "Some lead times could not be saved. Enter a valid minimum and an optional maximum in the selected unit. Previous values were kept."
 msgstr ""
 "Nie udało się zapisać części terminów. Podaj prawidłowe minimum i opcjonalne"
 " maksimum w wybranej jednostce. Zachowano poprzednie wartości."
 
-#: includes/class-admin.php:498
+#: includes/class-admin.php:509
 msgid "In stock"
 msgstr "W magazynie"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Low stock"
 msgstr "Niski stan magazynowy"
 
-#: includes/class-admin.php:500
+#: includes/class-admin.php:511
 msgid "On backorder"
 msgstr "Na zamówienie"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:512
 msgid "Out of stock"
 msgstr "Brak w magazynie"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:515
 msgid "Inherit / Default"
 msgstr "Dziedzicz / Domyślne"
 
-#: includes/class-admin.php:505
+#: includes/class-admin.php:516
 msgid "Custom"
 msgstr "Własny komunikat"
 
-#: includes/class-admin.php:506
+#: includes/class-admin.php:517
 msgid "Hide"
 msgstr "Ukryj"
 
-#: includes/class-admin.php:540
+#: includes/class-admin.php:551
 msgid "Mode"
 msgstr "Tryb"
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Custom message"
 msgstr "Własny komunikat"
 
-#: includes/class-admin.php:552
+#: includes/class-admin.php:563
 msgid "Use example"
 msgstr "Użyj przykładu"
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:564
 msgid "Insert {lead_time}"
 msgstr "Wstaw {lead_time}"
 
-#: includes/class-admin.php:557
+#: includes/class-admin.php:568
 msgid "With token replacement enabled, {lead_time} shows the dispatch time set here or inherited."
 msgstr "Po włączeniu zastępowania znacznika {lead_time} pokaże własny lub odziedziczony termin wysyłki."
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:570
 msgid "Replace the token with the effective lead time"
 msgstr "Zastępuj znacznik obowiązującym terminem wysyłki"
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:572
 msgid "Message without a lead time (optional)"
 msgstr "Komunikat bez terminu (opcjonalny)"
 
-#: includes/class-admin.php:566
+#: includes/class-admin.php:577
 msgid "Optional text color"
 msgstr "Opcjonalny kolor tekstu"
 
-#: includes/class-admin.php:568
+#: includes/class-admin.php:579
 msgid "Use theme color"
 msgstr "Użyj koloru motywu"
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:584
 msgid "Live preview"
 msgstr "Podgląd na żywo"
 
-#: includes/class-admin.php:575
+#: includes/class-admin.php:586
 msgid "Falls back to In stock rules or WooCommerce"
 msgstr "Sprawdza reguły stanu W magazynie lub używa komunikatu WooCommerce"
 
-#: includes/class-admin.php:575
+#: includes/class-admin.php:586
 msgid "Uses the WooCommerce default"
 msgstr "Używa domyślnego komunikatu WooCommerce"
 
-#: includes/class-admin.php:576
+#: includes/class-admin.php:587
 msgid "Message hidden"
 msgstr "Komunikat ukryty"
 
-#: includes/class-admin.php:577
+#: includes/class-admin.php:588
 msgid "Example (not saved)"
 msgstr "Przykład (niezapisany)"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:607
 msgid "Variation"
 msgstr "Wariant"
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:608
 msgid "Product"
 msgstr "Produkt"
 
-#: includes/class-admin.php:598
+#: includes/class-admin.php:609
 msgid "Assigned category"
 msgstr "Przypisana kategoria"
 
-#: includes/class-admin.php:599
+#: includes/class-admin.php:610
 msgid "Parent category"
 msgstr "Kategoria nadrzędna"
 
-#: includes/class-admin.php:600
+#: includes/class-admin.php:611
 msgid "Global settings"
 msgstr "Ustawienia globalne"
 
 #. translators: 1: Settings scope, 2: Product or category ID.
-#: includes/class-admin.php:603
+#: includes/class-admin.php:614
 #, php-format
 msgid "%1$s (ID %2$d)"
 msgstr "%1$s (ID %2$d)"
 
-#: includes/class-admin.php:617
-#: includes/class-admin.php:627
+#: includes/class-admin.php:628
+#: includes/class-admin.php:638
 msgid "Inherit"
 msgstr "Dziedzicz"
 
-#: includes/class-admin.php:618
+#: includes/class-admin.php:629
 msgid "Set a lead time"
 msgstr "Ustaw własny termin"
 
-#: includes/class-admin.php:619
+#: includes/class-admin.php:630
 msgid "No lead time (stop inheritance)"
 msgstr "Brak terminu (zatrzymaj dziedziczenie)"
 
-#: includes/class-admin.php:622
+#: includes/class-admin.php:633
 msgid "Hours"
 msgstr "Godziny"
 
-#: includes/class-admin.php:623
+#: includes/class-admin.php:634
 msgid "Calendar days"
 msgstr "Dni kalendarzowe"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:635
 msgid "Business days"
 msgstr "Dni robocze"
 
-#: includes/class-admin.php:628
+#: includes/class-admin.php:639
 msgid "Use full unit name"
 msgstr "Użyj pełnej nazwy jednostki"
 
-#: includes/class-admin.php:629
+#: includes/class-admin.php:640
 msgid "Use short unit name"
 msgstr "Użyj skróconej nazwy jednostki"
 
-#: includes/class-admin.php:633
+#: includes/class-admin.php:644
 msgid "Dispatch lead time"
 msgstr "Termin wysyłki"
 
-#: includes/class-admin.php:635
+#: includes/class-admin.php:646
 msgid "Lead time rule"
 msgstr "Reguła terminu"
 
-#: includes/class-admin.php:645
+#: includes/class-admin.php:656
 msgid "Minimum"
 msgstr "Minimum"
 
-#: includes/class-admin.php:649
+#: includes/class-admin.php:660
 msgid "Maximum (optional)"
 msgstr "Maksimum (opcjonalne)"
 
-#: includes/class-admin.php:654
+#: includes/class-admin.php:665
 msgid "Unit"
 msgstr "Jednostka"
 
-#: includes/class-admin.php:661
+#: includes/class-admin.php:672
 msgid "Time until the product is shipped. Leave the maximum blank to use a single value."
 msgstr ""
 "Czas do wysłania produktu. Zostaw puste maksimum, aby użyć jednej wartości."
 
-#: includes/class-admin.php:665
+#: includes/class-admin.php:676
 msgid "Display calendar days as “days”"
 msgstr "Wyświetlaj dni kalendarzowe jako „dni”"
 
-#: includes/class-admin.php:672
+#: includes/class-admin.php:683
 msgid "Changes the wording only. The dispatch time is still measured in calendar days."
 msgstr "Zmienia tylko treść komunikatu. Termin wysyłki nadal jest liczony w dniach kalendarzowych."
 
@@ -395,10 +395,18 @@ msgstr "%1$s · źródło: %2$s"
 msgid "Enable token replacement to preview this message."
 msgstr "Włącz zastępowanie znacznika, aby wyświetlić ten komunikat w podglądzie."
 
-#: includes/class-admin.php:99
-msgid "Quantity-based messages with hidden stock"
-msgstr "Komunikaty zależne od ilości przy ukrytym stanie"
+#: includes/class-admin.php:127
+msgid "Dynamic availability messages"
+msgstr "Dynamiczne komunikaty dostępności"
 
-#: includes/class-admin.php:100
-msgid "Allow the browser to learn the in-stock quantity so messages can change when a shopper selects more than is in stock."
-msgstr "Udostępnij przeglądarce próg dostępnego zapasu, aby komunikat zmieniał się po wybraniu większej ilości."
+#: includes/class-admin.php:128
+msgid "Automatically adjust availability messages and dispatch lead times to the quantity selected by the customer."
+msgstr "Automatycznie dostosowuj komunikat i termin wysyłki do ilości wybranej przez klienta."
+
+#: includes/class-admin.php:131
+msgid "Allow this also when stock quantities are hidden"
+msgstr "Zezwalaj również przy ukrytych stanach magazynowych"
+
+#: includes/class-admin.php:133
+msgid "Enabling this option allows customers to determine the available stock quantity by changing the selected quantity or inspecting the page data."
+msgstr "Włączenie tej opcji pozwala klientom ustalić ilość dostępnego zapasu poprzez zmianę zamawianej ilości lub odczyt danych strony."

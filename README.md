@@ -17,7 +17,7 @@ Version 1.0.0 was verified on WordPress 7.1.5 with WooCommerce 11.3.1. See [the 
 
 ## Quantity and stock privacy
 
-Quantity-aware messages work with the classic WooCommerce product form and with the Product Stock Indicator inside Add to Cart with Options. WooCommerce must track the stock and allow backorders. By default, the plugin respects WooCommerce's stock visibility settings. Enable **Quantity-based messages with hidden stock** only if you are comfortable with shoppers learning the threshold through browser data or by changing the selected quantity.
+Quantity-aware messages work with the classic WooCommerce product form and with the Product Stock Indicator inside Add to Cart with Options. WooCommerce must track the stock and allow backorders. By default, the plugin respects WooCommerce's stock visibility settings. Enable **Allow this also when stock quantities are hidden** under **Dynamic availability messages**, immediately below **Getting started**, only if you are comfortable with shoppers learning the threshold through browser data or by changing the selected quantity.
 
 The message reflects the units currently selected on the product page. Units already in the cart and stock changes after the page loaded are handled by WooCommerce's purchase validation.
 
