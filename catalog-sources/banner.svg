@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="772" height="250" viewBox="0 0 772 250" role="img">
+<title>Custom Availability Messages for WooCommerce — Availability messages</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#101C30"/><stop offset="1" stop-color="#192E4B"/></linearGradient>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#263E5B"/><stop offset="1" stop-color="#1A2F4A"/></linearGradient>
+</defs>
+<rect width="772" height="250" fill="url(#base)"/>
+<path d="M444 31v188" stroke="#39536F" stroke-width="1"/>
+<text x="38" y="78" fill="#F2F6FB" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="720">Custom Availability</text>
+<text x="38" y="118" fill="#F2F6FB" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="720">Messages</text>
+<text x="40" y="151" fill="#C7D9F0" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="550">for WooCommerce</text>
+<text x="40" y="209" fill="#B4C4D8" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400">Your products. Your messages. Your lead times.</text>
+<rect x="468" y="43" width="266" height="51" rx="9" fill="url(#paper)" stroke="#3D5877"/>
+<g transform="translate(493 68.5) scale(0.9615384615384616)"><circle r="13" fill="#6CE2A6" fill-opacity=".14" stroke="#6CE2A6" stroke-width="1.15"/><path d="M-4 0l2.5 2.5 5.5-6" fill="none" stroke="#6CE2A6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="515" y="64" fill="#F2F6FB" font-family="Segoe UI, Arial, sans-serif" font-size="14.1" font-weight="680">In stock</text>
+<text x="515" y="82" fill="#B4C4D8" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="400">Ships in 24 hours</text>
+<rect x="468" y="99" width="266" height="51" rx="9" fill="url(#paper)" stroke="#3D5877"/>
+<g transform="translate(493 124.5) scale(0.9615384615384616)"><circle r="13" fill="#FFD179" fill-opacity=".14" stroke="#FFD179" stroke-width="1.15"/><path d="M-3.5 0h7" fill="none" stroke="#FFD179" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="515" y="120" fill="#F2F6FB" font-family="Segoe UI, Arial, sans-serif" font-size="14.1" font-weight="680">Available to order</text>
+<text x="515" y="138" fill="#B4C4D8" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="400">Ships in 5–7 days</text>
+<rect x="468" y="155" width="266" height="51" rx="9" fill="url(#paper)" stroke="#3D5877"/>
+<g transform="translate(493 180.5) scale(0.9615384615384616)"><circle r="13" fill="#FF939C" fill-opacity=".14" stroke="#FF939C" stroke-width="1.15"/><path d="M-3-3l6 6m0-6l-6 6" fill="none" stroke="#FF939C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="515" y="176" fill="#F2F6FB" font-family="Segoe UI, Arial, sans-serif" font-size="14.1" font-weight="680">Out of stock</text>
+<text x="515" y="194" fill="#B4C4D8" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="400">Currently unavailable</text>
+</svg>
