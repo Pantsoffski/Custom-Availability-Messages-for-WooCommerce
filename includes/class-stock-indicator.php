@@ -23,9 +23,10 @@ final class Stock_Indicator {
 	/**
 	 * Use the same resolver as the classic templates.
 	 *
-	 * @param Availability $availability Availability resolver.
+	 * @param Availability      $availability Availability resolver.
+	 * @param Quantity_Messages $quantities   Quantity messages for the purchase form.
 	 */
-	public function __construct( private Availability $availability ) {}
+	public function __construct( private Availability $availability, private Quantity_Messages $quantities ) {}
 
 	/** Register the block filter and Store API presentation extension. */
 	public function register(): void {
@@ -105,6 +106,21 @@ final class Stock_Indicator {
 		if ( ! $subject instanceof WC_Product || ! $subject->is_type( array( 'simple', 'variable', 'variation' ) ) ) {
 			return $html;
 		}
+		$indicator = $this->render_indicator( $html, $subject );
+		if ( isset( $block->context['query']['isProductCollectionBlock'] ) || isset( $block->context['isDescendantOfGroupedProductSelector'] ) ) {
+			return $indicator;
+		}
+		return $this->quantities->block_html( $indicator, $subject );
+	}
+
+	/**
+	 * Render the normal one-unit stock indicator.
+	 *
+	 * @param string     $html    Original stock indicator.
+	 * @param WC_Product $subject Current product.
+	 * @return string
+	 */
+	private function render_indicator( string $html, WC_Product $subject ): string {
 		$data = $this->presentation_data( $subject );
 		if ( '' === $html ) {
 			if ( ! $data['overridden'] || $data['hidden'] ) {

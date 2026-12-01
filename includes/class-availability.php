@@ -29,17 +29,18 @@ final class Availability {
 	}
 
 	/**
-	 * Resolve the presentation rule for this product's current stock state.
+	 * Resolve the presentation rule for this product and state.
 	 *
-	 * @param WC_Product $product Product or variation.
+	 * @param WC_Product  $product Product or variation.
+	 * @param string|null $state Optional explicit presentation state.
 	 * @return array|null
 	 */
-	public function rule_for( WC_Product $product ): ?array {
+	public function rule_for( WC_Product $product, ?string $state = null ): ?array {
 		if ( ! $this->rules->has_message_rules( $product ) ) {
 			return null;
 		}
-		$state = self::state( $product );
-		$rule  = $this->rules->resolve( $product, $state );
+		$state ??= self::state( $product );
+		$rule    = $this->rules->resolve( $product, $state );
 		if ( empty( $rule['template'] ) || ! str_contains( $rule['text'], Lead_Times::TOKEN ) ) {
 			return $rule;
 		}

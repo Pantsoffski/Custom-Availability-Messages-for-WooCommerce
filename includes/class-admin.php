@@ -94,6 +94,13 @@ final class Admin {
 			),
 			array( 'type' => 'ppcam_rules' ),
 			array(
+				'type'    => 'checkbox',
+				'id'      => Quantity_Messages::OPTION,
+				'title'   => __( 'Quantity-based messages with hidden stock', 'custom-availability-messages-for-woocommerce' ),
+				'desc'    => __( 'Allow the browser to learn the in-stock quantity so messages can change when a shopper selects more than is in stock.', 'custom-availability-messages-for-woocommerce' ),
+				'default' => 'no',
+			),
+			array(
 				'type' => 'sectionend',
 				'id'   => self::SECTION,
 			),

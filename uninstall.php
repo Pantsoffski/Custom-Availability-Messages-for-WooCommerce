@@ -11,11 +11,13 @@ namespace PiotrPesta\CustomAvailabilityMessages;
 
 require_once __DIR__ . '/includes/class-rules.php';
 require_once __DIR__ . '/includes/class-lead-times.php';
+require_once __DIR__ . '/includes/class-quantity-messages.php';
 
 /** Remove the plugin's keys from the current site's option and metadata tables. */
 function uninstall_site(): void {
 	delete_option( Rules::OPTION );
 	delete_option( Lead_Times::OPTION );
+	delete_option( Quantity_Messages::OPTION );
 	delete_option( 'ppcam_review_prompt' );
 	delete_post_meta_by_key( Rules::META );
 	delete_post_meta_by_key( Lead_Times::META );

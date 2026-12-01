@@ -38,6 +38,7 @@ function load_plugin(): void {
 	require_once __DIR__ . '/includes/class-rules.php';
 	require_once __DIR__ . '/includes/class-lead-times.php';
 	require_once __DIR__ . '/includes/class-availability.php';
+	require_once __DIR__ . '/includes/class-quantity-messages.php';
 	require_once __DIR__ . '/includes/class-stock-indicator.php';
 	require_once __DIR__ . '/includes/lead-time-api.php';
 
@@ -45,7 +46,9 @@ function load_plugin(): void {
 	add_action( 'init', __NAMESPACE__ . '\\register_translation_path', 0 );
 	$availability = new Availability();
 	add_filter( 'woocommerce_get_stock_html', array( $availability, 'filter_stock_html' ), 20, 2 );
-	( new Stock_Indicator( $availability ) )->register();
+	$quantity_messages = new Quantity_Messages( $availability );
+	$quantity_messages->register();
+	( new Stock_Indicator( $availability, $quantity_messages ) )->register();
 
 	if ( is_admin() ) {
 		require_once __DIR__ . '/includes/class-admin.php';

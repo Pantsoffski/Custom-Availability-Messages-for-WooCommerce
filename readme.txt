@@ -27,6 +27,7 @@ Give shoppers clearer product availability messages and tell them when an order 
 * Insert `{lead_time}` to display the effective value in a stock message. A message using the token updates when its inherited lead time changes.
 * Display calendar days as **days** or **calendar days**. The wording can follow its own inheritance rule while the underlying dispatch time stays the same.
 * Add an optional message for products without a configured lead time.
+* On supported single-product forms, show the backorder message when the selected quantity exceeds tracked stock and WooCommerce allows backorders.
 
 Dispatch lead time is the time until a product is shipped. Delivery time also includes the carrier's transit time after dispatch.
 
@@ -73,6 +74,12 @@ After WooCommerce has initialized, call `\PiotrPesta\CustomAvailabilityMessages\
 
 CAM displays the configured time until dispatch. It does not calculate delivery dates, manage a holiday calendar or sync with Google Merchant Center on its own. External integrations can read the effective dispatch time through the PHP API.
 
+= Can the message change when shoppers select a larger quantity? =
+
+Yes. The classic WooCommerce product form and the Product Stock Indicator inside the Add to Cart with Options block can switch from the in-stock or low-stock message to the backorder message. WooCommerce must track the stock and allow backorders. The change reflects the quantity selected on the product page. It does not include units already in the cart. WooCommerce still validates purchases and stock.
+
+The browser compares the selected quantity with the in-stock threshold without making a request. If WooCommerce hides that stock count, CAM leaves the feature off unless you enable **Quantity-based messages with hidden stock** in the Availability messages settings. Enabling it lets a visitor determine the threshold. Without JavaScript, the original message remains.
+
 = What happens when I deactivate or delete the plugin? =
 
 Deactivation restores the WooCommerce display and keeps your settings. Deleting the plugin removes its settings from the installation.
@@ -86,6 +93,8 @@ Deactivation restores the WooCommerce display and keeps your settings. Deleting 
 5. Availability messages for an individual variation under Product data > Variations.
 6. A dispatch message on the public product page.
 7. The Settings link on the Installed Plugins screen.
+8. The in-stock dispatch message when a shopper selects one unit.
+9. The backorder message when the shopper selects more than the stocked quantity.
 
 == Changelog ==
 
@@ -95,3 +104,4 @@ Deactivation restores the WooCommerce display and keeps your settings. Deleting 
 * Add single values, ranges and an optional short label for calendar days.
 * Include the getting-started guide, live preview, message examples and `{lead_time}` token.
 * Support the Product Stock Indicator block and provide a read-only PHP API and bundled Polish translations.
+* Update storefront messages when the selected quantity crosses the in-stock threshold, with an explicit opt-in when WooCommerce hides the stock count.
