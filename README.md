@@ -13,7 +13,7 @@ On supported single-product forms, the message can switch to the backorder rule 
 3. Go to **WooCommerce → Settings → Products → Availability messages**. Open **Getting started** for the configuration steps.
 4. Set defaults there. For overrides, edit a product category, open **Product data → Inventory**, or expand **Availability messages** inside a variation.
 
-Version 1.0.0 was verified on WordPress 7.1.5 with WooCommerce 11.3.1. See [the plugin readme](readme.txt) for rule precedence, token replacement and examples.
+See [the plugin readme](readme.txt) for rule precedence, token replacement, examples and the changelog.
 
 ## Quantity and stock privacy
 

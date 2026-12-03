@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
 final class Admin {
 	private const SECTION       = 'ppcam_availability';
 	private const REVIEW_OPTION = 'ppcam_review_prompt';
-	private const REVIEW_URL    = ''; // Set after verifying the published WordPress.org review page.
+	private const REVIEW_URL    = 'https://wordpress.org/support/plugin/custom-availability-messages-for-woocommerce/reviews/#new-post';
 
 	/** Attach to WooCommerce and WordPress administration forms. */
 	public function register(): void {

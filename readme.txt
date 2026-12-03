@@ -4,7 +4,7 @@ Tags: woocommerce, stock status, product availability, backorders, lead time
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -97,6 +97,10 @@ Deactivation restores the WooCommerce display and keeps your settings. Deleting 
 9. The backorder message when the shopper selects more than the stocked quantity.
 
 == Changelog ==
+
+= 1.0.1 =
+
+* Enabled a discreet, dismissible review invitation on the plugin settings page.
 
 = 1.0.0 =
 

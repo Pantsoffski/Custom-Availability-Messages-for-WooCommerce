@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Custom Availability Messages for WooCommerce
  * Description: Customize WooCommerce availability messages and optional dispatch lead times.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 7.0
  * Requires PHP: 8.3
  * Requires Plugins: woocommerce
@@ -24,7 +24,7 @@ use Automattic\WooCommerce\Utilities\FeaturesUtil;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION     = '1.0.0';
+const VERSION     = '1.0.1';
 const PLUGIN_FILE = __FILE__;
 
 /**
